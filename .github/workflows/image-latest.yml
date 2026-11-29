@@ -2,6 +2,8 @@ name: build our image for latest
 
 on:
   workflow_dispatch:
+  repository_dispatch:
+    types: [php_update]
   push:
     branches: main
 

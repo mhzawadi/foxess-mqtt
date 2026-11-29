@@ -36,7 +36,7 @@ class foxess_data extends json {
     $this->redis  = new mhredis($this->config);
     $this->foxess_data = $this->redis->get('foxess_data');
 
-    if( $this->foxess_data['setup'] < time() ){
+    if( $this->foxess_data['setup'] < time() || !isset($this->foxess_data['device_total']) ){
       $this->log('Update MQTT and device list', 1);
       if( $this->device->list() === true ){
         $this->foxess_data = $this->redis->get('foxess_data');
