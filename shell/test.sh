@@ -20,7 +20,7 @@ then
   docker build -t mhzawadi/foxess-mqtt:dev-php -f Dockerfile .
 elif [ "$1" = "up" ]
 then
-  docker compose -f docker-compose-dev.yml up -d
+  docker compose -f docker-compose-dev.yml up
 else
   docker compose -f docker-compose-dev.yml down
 fi
