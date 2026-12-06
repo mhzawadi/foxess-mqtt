@@ -3,6 +3,29 @@
 
 ## (unreleased)
 
+### New
+
+*  automated updates. [Matthew Horwood]
+
+### Documentation
+
+*  update CHANGELOG.md. [github-actions]
+
+### Other
+
+* 0.1.19 (#117) [Matthew Horwood]
+
+  * chor: send docker start to background
+  chor: check for inverters
+  feat: automated updates
+
+  * doc: update composer lock file
+
+  ---------
+
+
+## v0.1.18 (2026-10-31)
+
 ### Documentation
 
 *  update CHANGELOG.md. [github-actions]
