@@ -11,7 +11,22 @@
 
 *  update CHANGELOG.md. [github-actions]
 
+*  update CHANGELOG.md. [github-actions]
+
 ### Other
+
+* 0.1.19 (#118) [Matthew Horwood]
+
+  * chor: send docker start to background
+  * chor: check for inverters
+  * feat: automated updates
+  * doc: update composer lock file
+  * bug: fix docker build
+  * chor: dependancy update
+  * feat: build images from script
+  * doc: update composer lock file
+
+  ---------
 
 * 0.1.19 (#117) [Matthew Horwood]
 
